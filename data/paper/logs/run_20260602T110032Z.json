@@ -1,0 +1,24 @@
+{
+  "report": {
+    "run_at": "2026-06-02T11:00:07.566040",
+    "today": "2026-06-02",
+    "rebalance_attempted": true,
+    "rebalance_executed": false,
+    "target_weights": null,
+    "trades_made": 0,
+    "equity_before": 99679.176191462,
+    "equity_after": 99679.176191462,
+    "notes": [
+      "Signal unchanged \u2014 no rebalance this run"
+    ]
+  },
+  "positions_after_run": {
+    "NMDC.NS": 220.01677292492695,
+    "BAJFINANCE.NS": 21.7491519719357,
+    "KOTAKBANK.NS": 51.60292892170416,
+    "CANBK.NS": 150.80460472067327,
+    "COALINDIA.NS": 43.41970290294391
+  },
+  "cash_after_run": 0.0653699487414201,
+  "total_trades_to_date": 21
+}

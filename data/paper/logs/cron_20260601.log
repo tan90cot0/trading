@@ -1,0 +1,33 @@
+===== Run at 2026-06-01T11:03:24Z =====
+Universe: 114 stocks
+PIT fundamentals: 5,576 filings, 112 symbols
+Cached history range: 2015-01-01 → 2026-05-08
+
+State: cash=₹10, positions=5, last_rebalance=2026-05-29T00:00:00
+
+============================================================
+Run at:               2026-06-01T11:03:35.005056
+Today's bar:          2026-06-01
+Equity before:        ₹98,595.65
+Equity after MTM:     ₹98,951.15
+Rebalance attempted:  True
+Rebalance executed:   True
+Trades made:          8
+Target weights:
+  BAJFINANCE.NS         20.0%
+  CANBK.NS              20.0%
+  KOTAKBANK.NS          20.0%
+  NMDC.NS               20.0%
+  COALINDIA.NS          20.0%
+
+Notes:
+  • Rebalanced: 8 fills
+
+Total return since 2026-05-19: -1.05%
+Current positions (5):
+  BAJFINANCE.NS           21.75 shares
+  CANBK.NS               150.80 shares
+  COALINDIA.NS            43.42 shares
+  KOTAKBANK.NS            51.60 shares
+  NMDC.NS                220.02 shares
+

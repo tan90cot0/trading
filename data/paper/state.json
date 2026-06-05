@@ -1,0 +1,263 @@
+{
+  "cash": 0.0653699487414201,
+  "positions": {
+    "NMDC.NS": 220.01677292492695,
+    "BAJFINANCE.NS": 21.7491519719357,
+    "KOTAKBANK.NS": 51.60292892170416,
+    "CANBK.NS": 150.80460472067327,
+    "COALINDIA.NS": 43.41970290294391
+  },
+  "trades": [
+    {
+      "timestamp": "2026-05-19T00:00:00",
+      "symbol": "COALINDIA.NS",
+      "shares": 43.28067460687238,
+      "price": 462.33105610656736,
+      "fee": 20.0,
+      "notional": 20010.0,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-19T00:00:00",
+      "symbol": "NMDC.NS",
+      "shares": 221.50847045301737,
+      "price": 90.33514591598511,
+      "fee": 20.0,
+      "notional": 20010.0,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-19T00:00:00",
+      "symbol": "KOTAKBANK.NS",
+      "shares": 51.48005148005148,
+      "price": 388.69424999999995,
+      "fee": 20.0,
+      "notional": 20009.999999999996,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-19T00:00:00",
+      "symbol": "BAJFINANCE.NS",
+      "shares": 21.56101824751191,
+      "price": 928.0637755737304,
+      "fee": 20.0,
+      "notional": 20010.0,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-19T00:00:00",
+      "symbol": "CANBK.NS",
+      "shares": 158.6070466537098,
+      "price": 125.15254133605956,
+      "fee": 20.0,
+      "notional": 19850.07496251874,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "NMDC.NS",
+      "shares": -2.9583031671548383,
+      "price": 92.9535,
+      "fee": 20.0,
+      "notional": 274.9846334481273,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "CANBK.NS",
+      "shares": -158.6070466537098,
+      "price": 134.89252671051025,
+      "fee": 20.0,
+      "notional": 21394.905277210695,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "COALINDIA.NS",
+      "shares": -43.28067460687238,
+      "price": 458.67054389953614,
+      "fee": 20.0,
+      "notional": 19851.570562273,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "KOTAKBANK.NS",
+      "shares": -51.48005148005148,
+      "price": 388.6555811004639,
+      "fee": 20.0,
+      "notional": 20008.009323061204,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "BAJAJHLDNG.NS",
+      "shares": 1.9229106487781662,
+      "price": 10575.285,
+      "fee": 20.0,
+      "notional": 20335.32814036401,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "BHEL.NS",
+      "shares": 47.93106035298,
+      "price": 424.2620127868652,
+      "fee": 20.0,
+      "notional": 20335.32814036401,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "BAJFINANCE.NS",
+      "shares": 0.6498506191067719,
+      "price": 915.5575255737305,
+      "fee": 20.0,
+      "notional": 594.9756248219529,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-05-29T00:00:00",
+      "symbol": "HINDALCO.NS",
+      "shares": 17.086449183901347,
+      "price": 1176.588,
+      "fee": 20.0,
+      "notional": 20103.71107238812,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "BAJAJHLDNG.NS",
+      "shares": -1.9229106487781662,
+      "price": 10444.775000000001,
+      "fee": 20.0,
+      "notional": 20084.369071591973,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "HINDALCO.NS",
+      "shares": -17.086449183901347,
+      "price": 1129.4350000000002,
+      "fee": 20.0,
+      "notional": 19298.03373401962,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "BAJFINANCE.NS",
+      "shares": -0.4617168946829828,
+      "price": 910.9942872009278,
+      "fee": 20.0,
+      "notional": 420.6214533603498,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "BHEL.NS",
+      "shares": -47.93106035298,
+      "price": 416.79150000000004,
+      "fee": 20.0,
+      "notional": 19977.258541109066,
+      "note": "rebalance sell"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "KOTAKBANK.NS",
+      "shares": 51.60292892170416,
+      "price": 384.3420688934326,
+      "fee": 20.0,
+      "notional": 19833.176462728527,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "CANBK.NS",
+      "shares": 150.80460472067327,
+      "price": 131.5157219467163,
+      "fee": 20.0,
+      "notional": 19833.176462728527,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "COALINDIA.NS",
+      "shares": 43.41970290294391,
+      "price": 456.7782627868652,
+      "fee": 20.0,
+      "notional": 19833.176462728527,
+      "note": "rebalance buy"
+    },
+    {
+      "timestamp": "2026-06-01T00:00:00",
+      "symbol": "NMDC.NS",
+      "shares": 1.466605639064425,
+      "price": 89.14454847335814,
+      "fee": 20.0,
+      "notional": 130.73989748287903,
+      "note": "rebalance buy"
+    }
+  ],
+  "equity_curve": [
+    [
+      "2026-05-19",
+      99089.47673145702
+    ],
+    [
+      "2026-05-20",
+      99339.74914736384
+    ],
+    [
+      "2026-05-21",
+      98928.86019923922
+    ],
+    [
+      "2026-05-22",
+      78767.04776563626
+    ],
+    [
+      "2026-05-08",
+      100942.36881428817
+    ],
+    [
+      "2026-05-27",
+      101857.40353504875
+    ],
+    [
+      "2026-05-29",
+      98563.1503515495
+    ],
+    [
+      "2026-06-01",
+      98951.15258350282
+    ],
+    [
+      "2026-06-02",
+      99679.176191462
+    ],
+    [
+      "2026-06-03",
+      100251.56174965379
+    ],
+    [
+      "2026-06-04",
+      100527.83737563281
+    ],
+    [
+      "2026-06-05",
+      100248.74450660805
+    ]
+  ],
+  "last_rebalance": "2026-06-01T00:00:00",
+  "strategy_name": "mfpit_top5_lb189_sk0_val_qual_evt2",
+  "initial_capital": 100000.0,
+  "created_at": "2026-05-19T12:31:49.740404",
+  "strategy_last_picks": [
+    "BAJFINANCE.NS",
+    "CANBK.NS",
+    "COALINDIA.NS",
+    "KOTAKBANK.NS",
+    "NMDC.NS"
+  ],
+  "strategy_last_pick_date": "2026-05-29T00:00:00"
+}

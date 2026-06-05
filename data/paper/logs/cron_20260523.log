@@ -1,0 +1,34 @@
+===== Run at 2026-05-23T11:13:49Z =====
+$ABBOTINDIA.NS: possibly delisted; no price data found  (1d 2026-05-14 -> 2026-05-24)
+$CANBK.NS: possibly delisted; no price data found  (1d 2026-05-14 -> 2026-05-24)
+$CHOLAFIN.NS: possibly delisted; no price data found  (1d 2026-05-14 -> 2026-05-24)
+$SAIL.NS: possibly delisted; no price data found  (1d 2026-05-14 -> 2026-05-24)
+$TATACOMM.NS: possibly delisted; no price data found  (1d 2026-05-14 -> 2026-05-24)
+$TATACONSUM.NS: possibly delisted; no price data found  (1d 2026-05-14 -> 2026-05-24)
+Universe: 114 stocks
+PIT fundamentals: 5,576 filings, 112 symbols
+Cached history range: 2015-01-01 → 2026-05-08
+
+State: cash=₹10, positions=5, last_rebalance=2026-05-19T00:00:00
+
+  WARN: Telegram send exception: ConnectionError: ('Connection aborted.', ConnectionResetError(54, 'Connection reset by peer'))
+============================================================
+Run at:               2026-05-23T11:13:51.640631
+Today's bar:          2026-05-22
+Equity before:        ₹78,767.05
+Equity after MTM:     ₹78,767.05
+Rebalance attempted:  True
+Rebalance executed:   False
+Trades made:          0
+
+Notes:
+  • Signal unchanged — no rebalance this run
+
+Total return since 2026-05-19: -21.23%
+Current positions (5):
+  BAJFINANCE.NS           21.56 shares
+  CANBK.NS               158.61 shares
+  COALINDIA.NS            43.28 shares
+  KOTAKBANK.NS            51.48 shares
+  NMDC.NS                221.51 shares
+

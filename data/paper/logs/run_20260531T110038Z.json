@@ -1,0 +1,24 @@
+{
+  "report": {
+    "run_at": "2026-05-31T11:00:07.617180",
+    "today": "2026-05-29",
+    "rebalance_attempted": true,
+    "rebalance_executed": false,
+    "target_weights": null,
+    "trades_made": 0,
+    "equity_before": 98563.1503515495,
+    "equity_after": 98563.1503515495,
+    "notes": [
+      "Signal unchanged \u2014 no rebalance this run"
+    ]
+  },
+  "positions_after_run": {
+    "NMDC.NS": 218.55016728586253,
+    "BAJFINANCE.NS": 22.210868866618682,
+    "BAJAJHLDNG.NS": 1.9229106487781662,
+    "BHEL.NS": 47.93106035298,
+    "HINDALCO.NS": 17.086449183901347
+  },
+  "cash_after_run": 10.051855536192306,
+  "total_trades_to_date": 13
+}

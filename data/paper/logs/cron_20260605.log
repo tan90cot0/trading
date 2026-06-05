@@ -1,0 +1,29 @@
+===== Run at 2026-06-05T11:00:05Z =====
+$CHOLAFIN.NS: possibly delisted; no price data found  (1d 2026-05-27 -> 2026-06-06)
+$DABUR.NS: possibly delisted; no price data found  (1d 2026-05-27 -> 2026-06-06)
+Universe: 114 stocks
+PIT fundamentals: 5,576 filings, 112 symbols
+Cached history range: 2015-01-01 → 2026-05-08
+
+State: cash=₹0, positions=5, last_rebalance=2026-06-01T00:00:00
+
+============================================================
+Run at:               2026-06-05T11:00:06.527824
+Today's bar:          2026-06-05
+Equity before:        ₹100,248.74
+Equity after MTM:     ₹100,248.74
+Rebalance attempted:  True
+Rebalance executed:   False
+Trades made:          0
+
+Notes:
+  • Signal unchanged — no rebalance this run
+
+Total return since 2026-05-19: +0.25%
+Current positions (5):
+  BAJFINANCE.NS           21.75 shares
+  CANBK.NS               150.80 shares
+  COALINDIA.NS            43.42 shares
+  KOTAKBANK.NS            51.60 shares
+  NMDC.NS                220.02 shares
+

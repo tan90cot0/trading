@@ -1,0 +1,30 @@
+{
+  "report": {
+    "run_at": "2026-05-19T12:31:49.740877",
+    "today": "2026-05-19",
+    "rebalance_attempted": true,
+    "rebalance_executed": true,
+    "target_weights": {
+      "BAJFINANCE.NS": 0.2,
+      "KOTAKBANK.NS": 0.2,
+      "CANBK.NS": 0.2,
+      "NMDC.NS": 0.2,
+      "COALINDIA.NS": 0.2
+    },
+    "trades_made": 5,
+    "equity_before": 100000.0,
+    "equity_after": 99089.47673145702,
+    "notes": [
+      "Rebalanced: 5 fills"
+    ]
+  },
+  "positions_after_run": {
+    "COALINDIA.NS": 43.28067460687238,
+    "NMDC.NS": 221.50847045301737,
+    "KOTAKBANK.NS": 51.48005148005148,
+    "BAJFINANCE.NS": 21.56101824751191,
+    "CANBK.NS": 158.6070466537098
+  },
+  "cash_after_run": 9.925037481258187,
+  "total_trades_to_date": 5
+}

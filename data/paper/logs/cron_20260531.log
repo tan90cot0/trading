@@ -1,0 +1,27 @@
+===== Run at 2026-05-31T11:00:05Z =====
+Universe: 114 stocks
+PIT fundamentals: 5,576 filings, 112 symbols
+Cached history range: 2015-01-01 → 2026-05-08
+
+State: cash=₹10, positions=5, last_rebalance=2026-05-29T00:00:00
+
+============================================================
+Run at:               2026-05-31T11:00:07.617180
+Today's bar:          2026-05-29
+Equity before:        ₹98,563.15
+Equity after MTM:     ₹98,563.15
+Rebalance attempted:  True
+Rebalance executed:   False
+Trades made:          0
+
+Notes:
+  • Signal unchanged — no rebalance this run
+
+Total return since 2026-05-19: -1.44%
+Current positions (5):
+  BAJAJHLDNG.NS            1.92 shares
+  BAJFINANCE.NS           22.21 shares
+  BHEL.NS                 47.93 shares
+  HINDALCO.NS             17.09 shares
+  NMDC.NS                218.55 shares
+
